@@ -15,8 +15,8 @@
     "stations": [
       {
         "name": "Colombo Fort",
-        "arrivalTime": "06:00",
-        "departureTime": "06:05"
+        "arrivalTime": "06:15",
+        "departureTime": "06:17"
       },
       {
         "name": "Bambalapitiya",
@@ -67,6 +67,11 @@
         "name": "Matara",
         "arrivalTime": "09:40",
         "departureTime": "09:45"
+      },
+      {
+        "name": "Beliaththa",
+        "arrivalTime": "10.08",
+        "departureTime": ""
       }
     ]
   },
@@ -209,6 +214,82 @@
         "name": "Matara",
         "arrivalTime": "11:25",
         "departureTime": "11:30"
+      }
+    ]
+  },
+  {
+    "id": "1205",
+    "name": "Slow Coastal",
+    "type": "Slow Train",
+    "runningDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true,
+      "sat": true,
+      "sun": false
+    },
+    "stations": [
+      {
+        "name": "Colombo Fort",
+        "arrivalTime": "06:30",
+        "departureTime": "06:50"
+      },
+      {
+        "name": "Bambalapitiya",
+        "arrivalTime": "07:42",
+        "departureTime": "07:44"
+      },
+      {
+        "name": "Mount Lavinia",
+        "arrivalTime": "07:52",
+        "departureTime": "07:53"
+      },
+      {
+        "name": "Moratuwa",
+        "arrivalTime": "08:03",
+        "departureTime": "08:04"
+      },
+      {
+        "name": "Panadura",
+        "arrivalTime": "08:20",
+        "departureTime": "08:25"
+      },
+      {
+        "name": "Kalutara North",
+        "arrivalTime": "08:50",
+        "departureTime": "08:52"
+      },
+      {
+        "name": "Gintota",
+        "arrivalTime": "09:30",
+        "departureTime": "09:32"
+      },
+      {
+        "name": "Galle",
+        "arrivalTime": "10:00",
+        "departureTime": "10:10"
+      },
+      {
+        "name": "Ambalangoda",
+        "arrivalTime": "10:45",
+        "departureTime": "10:46"
+      },
+      {
+        "name": "Talpe",
+        "arrivalTime": "11:05",
+        "departureTime": "11:06"
+      },
+      {
+        "name": "Matara",
+        "arrivalTime": "11:25",
+        "departureTime": "11:30"
+      },
+      {
+        "name": "Beliaththa",
+        "arrivalTime": "10.08",
+        "departureTime": "End"
       }
     ]
   }
