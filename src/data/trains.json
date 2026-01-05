@@ -1,0 +1,215 @@
+[
+  {
+    "id": "1011",
+    "name": "Coastal Intercity Express",
+    "type": "Intercity",
+    "runningDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true,
+      "sat": true,
+      "sun": true
+    },
+    "stations": [
+      {
+        "name": "Colombo Fort",
+        "arrivalTime": "06:00",
+        "departureTime": "06:05"
+      },
+      {
+        "name": "Bambalapitiya",
+        "arrivalTime": "06:12",
+        "departureTime": "06:13"
+      },
+      {
+        "name": "Mount Lavinia",
+        "arrivalTime": "06:22",
+        "departureTime": "06:23"
+      },
+      {
+        "name": "Moratuwa",
+        "arrivalTime": "06:33",
+        "departureTime": "06:34"
+      },
+      {
+        "name": "Panadura",
+        "arrivalTime": "06:50",
+        "departureTime": "06:52"
+      },
+      {
+        "name": "Kalutara North",
+        "arrivalTime": "07:10",
+        "departureTime": "07:11"
+      },
+      {
+        "name": "Galle",
+        "arrivalTime": "08:20",
+        "departureTime": "08:25"
+      },
+      {
+        "name": "Hikkaduwa",
+        "arrivalTime": "08:55",
+        "departureTime": "08:56"
+      },
+      {
+        "name": "Ambalangoda",
+        "arrivalTime": "09:10",
+        "departureTime": "09:11"
+      },
+      {
+        "name": "Talpe",
+        "arrivalTime": "09:20",
+        "departureTime": "09:21"
+      },
+      {
+        "name": "Matara",
+        "arrivalTime": "09:40",
+        "departureTime": "09:45"
+      }
+    ]
+  },
+  {
+    "id": "1053",
+    "name": "Night Mail",
+    "type": "Night Mail",
+    "runningDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true,
+      "sat": true,
+      "sun": false
+    },
+    "stations": [
+      {
+        "name": "Colombo Fort",
+        "arrivalTime": "22:00",
+        "departureTime": "22:05"
+      },
+      {
+        "name": "Bambalapitiya",
+        "arrivalTime": "22:12",
+        "departureTime": "22:13"
+      },
+      {
+        "name": "Mount Lavinia",
+        "arrivalTime": "22:22",
+        "departureTime": "22:23"
+      },
+      {
+        "name": "Moratuwa",
+        "arrivalTime": "22:33",
+        "departureTime": "22:34"
+      },
+      {
+        "name": "Panadura",
+        "arrivalTime": "22:50",
+        "departureTime": "22:52"
+      },
+      {
+        "name": "Kalutara North",
+        "arrivalTime": "23:10",
+        "departureTime": "23:11"
+      },
+      {
+        "name": "Galle",
+        "arrivalTime": "00:20",
+        "departureTime": "00:25"
+      },
+      {
+        "name": "Hikkaduwa",
+        "arrivalTime": "00:55",
+        "departureTime": "00:56"
+      },
+      {
+        "name": "Ambalangoda",
+        "arrivalTime": "01:10",
+        "departureTime": "01:11"
+      },
+      {
+        "name": "Talpe",
+        "arrivalTime": "01:20",
+        "departureTime": "01:21"
+      },
+      {
+        "name": "Matara",
+        "arrivalTime": "01:40",
+        "departureTime": "01:45"
+      }
+    ]
+  },
+  {
+    "id": "1205",
+    "name": "Slow Coastal",
+    "type": "Slow Train",
+    "runningDays": {
+      "mon": true,
+      "tue": true,
+      "wed": true,
+      "thu": true,
+      "fri": true,
+      "sat": true,
+      "sun": false
+    },
+    "stations": [
+      {
+        "name": "Colombo Fort",
+        "arrivalTime": "07:30",
+        "departureTime": "07:35"
+      },
+      {
+        "name": "Bambalapitiya",
+        "arrivalTime": "07:42",
+        "departureTime": "07:44"
+      },
+      {
+        "name": "Mount Lavinia",
+        "arrivalTime": "07:52",
+        "departureTime": "07:53"
+      },
+      {
+        "name": "Moratuwa",
+        "arrivalTime": "08:03",
+        "departureTime": "08:04"
+      },
+      {
+        "name": "Panadura",
+        "arrivalTime": "08:20",
+        "departureTime": "08:25"
+      },
+      {
+        "name": "Kalutara North",
+        "arrivalTime": "08:50",
+        "departureTime": "08:52"
+      },
+      {
+        "name": "Gintota",
+        "arrivalTime": "09:30",
+        "departureTime": "09:32"
+      },
+      {
+        "name": "Galle",
+        "arrivalTime": "10:00",
+        "departureTime": "10:10"
+      },
+      {
+        "name": "Ambalangoda",
+        "arrivalTime": "10:45",
+        "departureTime": "10:46"
+      },
+      {
+        "name": "Talpe",
+        "arrivalTime": "11:05",
+        "departureTime": "11:06"
+      },
+      {
+        "name": "Matara",
+        "arrivalTime": "11:25",
+        "departureTime": "11:30"
+      }
+    ]
+  }
+]
